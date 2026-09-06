@@ -52,6 +52,9 @@ an event-correlation script, investigative output, and documented limitations.
 - Building a public portfolio of reproducible DFIR research and detection tools
 - Studying x86-64 assembly and reverse engineering
 - Completing a bachelor's degree in Information Systems
+- ## Platforms
+TryHackMe:
+https://tryhackme.com/p/Debuster
 
 ## Contact
 
