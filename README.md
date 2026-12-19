@@ -1,66 +1,51 @@
-# Vitalii | Debusterlil
+# Vitalii Kukhol | Debusterlil
 
-**Independent DFIR researcher focused on Windows forensics and threat detection.**
+**Independent DFIR researcher focused on Windows forensics and threat detection**
 
-I build reproducible Windows labs, investigate endpoint artifacts, and turn
-forensic findings into practical detection logic. I am a published author at
-[Xakep.ru](https://xakep.ru/author/debuster/) and currently deepen my skills in
-malware analysis, x86-64 assembly, and reverse engineering.
+I build reproducible Windows labs to study what remains after a program runs, a file disappears, or a persistence mechanism is removed. I correlate event logs with disk and memory artifacts, then turn those findings into PowerShell checks and Sigma rules.
 
-## Research focus
+I write about my investigations for [Forensic Focus](https://www.forensicfocus.com/articles/investigating-wmi-permanent-event-subscription-persistence/) and [Xakep](https://xakep.ru/author/debuster/).
 
-- Windows artifact correlation and timeline reconstruction
-- Detection engineering with Sysmon and PowerShell
-- WMI persistence and defensive analysis
-- Memory forensics and network evidence reconstruction
-- Malware analysis and x86-64 reverse engineering — currently studying
+## Selected publications
 
-## Featured project
+### [Investigating WMI Permanent Event Subscription Persistence](https://www.forensicfocus.com/articles/investigating-wmi-permanent-event-subscription-persistence/)
+**Forensic Focus** · October 2026 · English
 
-### [T1070.004 File Deletion Detection for Windows](https://github.com/Debusterlil/T1070.004-File-Deletion-Detection)
+How can an investigator tell whether a registered WMI subscription actually fired? I trace the evidence from registration to script execution, examine what survives in memory, and verify that cleanup worked.
 
-A focused DFIR lab and PowerShell proof of concept that correlates Sysmon
-`ProcessCreate` (Event ID 1) and `FileDeleteDetected` (Event ID 26) events by
-full path and time window. The project includes a minimal Sysmon configuration,
-an event-correlation script, investigative output, and documented limitations.
+### [Echo of the Void: Recovering Traces of Deleted Files in Windows](https://xakep.ru/2026/08/28/windows-forensic-recovery/)
+**Xakep** · August 2026 · Russian · Editor’s Choice
 
-[View the repository](https://github.com/Debusterlil/T1070.004-File-Deletion-Detection)
-·
-[Read the accompanying research](https://xakep.ru/2026/08/28/windows-forensic-recovery/)
+I follow a file through execution, deletion, Recycle Bin cleanup, and a reboot to see which Windows 11 artifacts still reveal its history.
 
-## Publications
+### [Ghost Hunting: WMI Permanent Subscription Persistence in Windows](https://xakep.ru/2026/08/07/wmi-persistence/)
+**Xakep** · August 2026 · Russian
 
-- **[Echo of the Void: Recovering Traces of Deleted Files in Windows](https://xakep.ru/2026/08/28/windows-forensic-recovery/)**
-  A Windows 11 forensic study of traces that remain after execution, file
-  deletion, Recycle Bin cleanup, and reboot. *Editor's Choice; published in
-  Russian.*
+I compare evidence from Windows event logs, the WMI repository, and memory to reconstruct a permanent subscription and identify detection opportunities.
 
-- **[Ghost Hunting: WMI Permanent Subscription Persistence in Windows](https://xakep.ru/2026/08/07/wmi-persistence/)**
-  A hands-on examination of WMI persistence across event logs, on-disk
-  artifacts, and memory, with practical detection and defensive measures.
-  *Published in Russian.*
+## Featured projects
 
-[View all publications on Xakep.ru](https://xakep.ru/author/debuster/)
+### [ActiveScriptEventConsumer · WMI persistence case study](https://github.com/Debusterlil/ActiveScriptEventConsumer-DFIR)
+
+Follow the investigation through a sanitized timeline and an evidence matrix. The repository includes Sigma rules, a read-only hunting checklist, and steps to verify removal of the subscription.
+
+### [T1070.004 · File deletion detection for Windows](https://github.com/Debusterlil/T1070.004-File-Deletion-Detection)
+
+A PowerShell detector flags executables deleted shortly after launch. It matches Sysmon events 1 and 26 by full path and time window, then returns the source event record IDs for review.
+
+## Achievements & platforms
+
+- **Huntress CTF 2026** — placed 80th out of 1,500 entries.
+- **[TryHackMe](https://tryhackme.com/p/Debuster)** — reached the top 3%.
 
 ## Toolkit
 
-`PowerShell` · `Sysmon` · `Volatility 3` · `Ghidra` · `GDB` · `tshark` ·
-`bulk_extractor` · `MITRE ATT&CK`
+`PowerShell` · `Sysmon` · `Sigma` · `Volatility 3` · `Ghidra` · `GDB` · `tshark` · `bulk_extractor` · `MITRE ATT&CK`
 
-## Current direction
-
-- Building a public portfolio of reproducible DFIR research and detection tools
-- Studying x86-64 assembly and reverse engineering
-- Completing a bachelor's degree in Information Systems
-- ## Platforms
-TryHackMe:
-https://tryhackme.com/p/Debuster
+I’m pursuing a bachelor’s degree in Information Systems and studying malware analysis, x86-64 assembly, and reverse engineering.
 
 ## Contact
 
-Open to junior DFIR, threat detection, threat hunting, research collaboration,
-and technical publication opportunities.
+I’m open to junior roles in DFIR, threat detection, and threat hunting. I also welcome research collaborations and technical writing opportunities.
 
-- Telegram: [@debusterlil](https://t.me/debusterlil)
-- Email: [haiserlil@outlook.com](mailto:haiserlil@outlook.com)
-- Publications: [Xakep.ru author page](https://xakep.ru/author/debuster/)
+[Email](mailto:haiserlil@outlook.com) · [Telegram](https://t.me/debusterlil) · [Forensic Focus article](https://www.forensicfocus.com/articles/investigating-wmi-permanent-event-subscription-persistence/) · [Xakep author page](https://xakep.ru/author/debuster/)
